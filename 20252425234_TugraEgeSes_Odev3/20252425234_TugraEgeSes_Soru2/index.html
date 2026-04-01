@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soru 2 - Alışveriş Sepeti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>Alışveriş Sepeti Toplamı</h1>
+        <p class="subtitle">Ürün bilgilerini girip sepet toplamını hesaplayabilirsiniz.</p>
+
+        <form action="sepet_toplam.php" method="post" novalidate>
+            <label for="urun_adi">Ürün Adı</label>
+            <input type="text" id="urun_adi" name="urun_adi" placeholder="Örnek: Defter" required>
+
+            <label for="urun_fiyati">Ürün Fiyatı</label>
+            <input type="number" id="urun_fiyati" name="urun_fiyati" min="0" step="0.01" placeholder="Örnek: 50" required>
+
+            <label for="adet">Adet</label>
+            <input type="number" id="adet" name="adet" min="1" step="1" placeholder="Örnek: 2" required>
+
+            <label for="kdv_orani">KDV Oranı (%)</label>
+            <input type="number" id="kdv_orani" name="kdv_orani" min="0" max="20" step="0.01" placeholder="0 - 20 arası" required>
+
+            <label for="indirim_kodu">İndirim Kodu (İsteğe Bağlı)</label>
+            <input type="text" id="indirim_kodu" name="indirim_kodu" placeholder="Örnek: IND80, TEST15">
+
+            <button type="submit">Hesapla</button>
+        </form>
+    </main>
+</body>
+</html>
